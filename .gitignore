@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite database files (auto-generated on start / seed)
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
